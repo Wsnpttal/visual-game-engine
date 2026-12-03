@@ -1,1 +1,0 @@
-something in here i am not sure what but something when i was a kid my dog would always eat my shit i dont know why but it was weird ngl but you know how it is from when you where a kid right? i dont know if people had the samething i did but you know how it is
