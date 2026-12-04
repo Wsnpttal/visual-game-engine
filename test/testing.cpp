@@ -1,5 +1,7 @@
-#include <print>
+#include <iostream>
 
-int main() {
-    std::println("hello world");
+int main()
+{
+    std::cout << "hello world!";
+   return 0;
 }
